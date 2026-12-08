@@ -21,31 +21,31 @@
     "drake-timing": {
       "title": "drake timing",
       "id": "3zeb4mwxbXyJDfy4tQ2x2t",
-      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0254cb268d9881315bda50c6ef",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0254cb268d9881315bda50c6ef",
       "spotify": "https://open.spotify.com/track/3zeb4mwxbXyJDfy4tQ2x2t"
     },
     "casually-flexing": {
       "title": "casually flexing",
       "id": "3kAV79hqBdeKR2EECkNsz8",
-      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02528b9f466ae2b292e4c4fca3",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02528b9f466ae2b292e4c4fca3",
       "spotify": "https://open.spotify.com/track/3kAV79hqBdeKR2EECkNsz8"
     },
     "stylez-be": {
       "title": "stylez be",
       "id": "20RbaHgNisFO2YNSwxIzX6",
-      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025a41fc935886a2098fffed6d",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025a41fc935886a2098fffed6d",
       "spotify": "https://open.spotify.com/track/20RbaHgNisFO2YNSwxIzX6"
     },
     "flyest-inna-room": {
       "title": "flyest inna room",
       "id": "2lxq7iPmcOrLkHtDFi4Uwj",
-      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020414fbff62fdd8b2f48cc727",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020414fbff62fdd8b2f48cc727",
       "spotify": "https://open.spotify.com/track/2lxq7iPmcOrLkHtDFi4Uwj"
     },
     "different-cloth": {
       "title": "different cloth",
       "id": "3b6yoext6LRAhJ2XpF9OGG",
-      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0214fa25920c6ca8b8b6cc4fd9",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0214fa25920c6ca8b8b6cc4fd9",
       "spotify": "https://open.spotify.com/track/3b6yoext6LRAhJ2XpF9OGG"
     },
     "when-the-dust-settles-acoustic": {
@@ -93,13 +93,13 @@
     "when-the-dust-settles": {
       "title": "when the dust settles",
       "id": "3zZPg3SndFGqB9apjcpNQ0",
-      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024487366e5a75eb1a00b209cd",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024487366e5a75eb1a00b209cd",
       "spotify": "https://open.spotify.com/track/3zZPg3SndFGqB9apjcpNQ0"
     },
     "raps-funeral": {
       "title": "rap's funeral",
       "id": "53uOvljb0DUCNrATLwNk80",
-      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0236c2e239883498ed41e71ba5",
+      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0236c2e239883498ed41e71ba5",
       "spotify": "https://open.spotify.com/track/53uOvljb0DUCNrATLwNk80"
     },
     "2025-intro": {
@@ -111,7 +111,7 @@
     "i-wanna-buy-a-gun": {
       "title": "i wanna buy a gun",
       "id": "6UI0gKh2J8FIZuOEvslMbn",
-      "cover": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cbe90e2bed146626e389f76d",
+      "cover": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02cbe90e2bed146626e389f76d",
       "spotify": "https://open.spotify.com/track/6UI0gKh2J8FIZuOEvslMbn"
     },
     "ilovewomen": {
@@ -147,17 +147,25 @@
   },
   "missing_sc": [
     {
-      "title": "different onee >:) prod. 129jayy",
-      "permalink": "different-onee-prod-129jayy",
-      "url": "https://soundcloud.com/user-363377229/different-onee-prod-129jayy",
-      "created": "2026-11-06",
-      "artwork": "https://i1.sndcdn.com/artworks-X5NG57y1ovxPC7zA-spUXtA-t500x500.jpg",
-      "slug": "different-onee-prod-129jayy"
+      "title": "cold cuddles (prod. sygen)",
+      "permalink": "cold-cuddles-prod-sygen",
+      "url": "https://soundcloud.com/user-363377229/cold-cuddles-prod-sygen",
+      "created": "2026-12-04",
+      "artwork": "https://i1.sndcdn.com/artworks-8gZhN0xLVmQ9IMzl-4oPSpg-t500x500.jpg",
+      "slug": "cold-cuddles-prod-sygen"
     }
   ],
   "new_spotify": [],
   "attached_spotify": [],
   "sc_all": [
+    {
+      "title": "cold cuddles (prod. sygen)",
+      "permalink": "cold-cuddles-prod-sygen",
+      "url": "https://soundcloud.com/user-363377229/cold-cuddles-prod-sygen",
+      "created": "2026-12-04",
+      "artwork": "https://i1.sndcdn.com/artworks-8gZhN0xLVmQ9IMzl-4oPSpg-t500x500.jpg",
+      "slug": "cold-cuddles-prod-sygen"
+    },
     {
       "title": "different onee >:) prod. 129jayy",
       "permalink": "different-onee-prod-129jayy",
@@ -696,6 +704,6 @@
     }
   ],
   "added": [
-    "different-onee-prod-129jayy"
+    "cold-cuddles-prod-sygen"
   ]
 }

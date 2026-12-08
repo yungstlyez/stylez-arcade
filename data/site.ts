@@ -7,7 +7,7 @@ export const site = {
   instagram: "@nonchalantrapper",
   tiktok: "@notcallmestylez",
   chronicleHandle: "@stylezchroniclez",
-  featuredReleaseSlug: "different-onee-prod-129jayy",
+  featuredReleaseSlug: "cold-cuddles-prod-sygen",
   latestSpotifySlug: "5-in-singles",
   featuredGameSlug: "bodega-run",
   featuredLocationSlug: "southside",
@@ -17,7 +17,7 @@ export const site = {
   /** Full catalog player — SoundCloud advances tracks inside the widget. */
   soundcloud: "https://soundcloud.com/user-363377229",
   /** First cut the artist-page widget should land on. */
-  soundcloudStartSlug: "different-onee-prod-129jayy",
+  soundcloudStartSlug: "cold-cuddles-prod-sygen",
   title: "STYLEZ ARCADE",
   logo: "/art/logo-primary.png",
   portrait: "/art/portrait-stylez.png",
