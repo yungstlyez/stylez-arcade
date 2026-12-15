@@ -2,16 +2,36 @@ import type { Release } from "@/types";
 
 export const releases: Release[] = [
   {
-    id: "rel-different-onee-prod-129jayy",
-    slug: "different-onee-prod-129jayy",
-    title: "different onee >:) prod. 129jayy",
+    id: "rel-cold-cuddles-prod-sygen",
+    slug: "cold-cuddles-prod-sygen",
+    title: "cold cuddles (prod. sygen)",
     subtitle: "Latest file",
     year: 2026,
-    cover: "/art/covers/different-onee-prod-129jayy.jpg",
+    cover: "/art/covers/cold-cuddles-prod-sygen.jpg",
     audio: "/audio/flatbed-freestyle.wav",
     featured: true,
     soundcloudOnly: true,
     rarity: "Featured",
+    type: "Single",
+    era: "Southside Chronicles",
+    description:
+      "SoundCloud exclusive from the live Callmestylez feed.",
+    credits: [{ role: "Artist", name: "Callmestylez" }],
+    streamingLinks: {
+      soundcloud: "https://soundcloud.com/user-363377229/cold-cuddles-prod-sygen",
+    },
+    characters: ["stylez"],
+    locations: ["southside", "the-city"],
+    chronicles: ["the-world-comes-online"],
+  },
+  {
+    id: "rel-different-onee-prod-129jayy",
+    slug: "different-onee-prod-129jayy",
+    title: "different onee >:) prod. 129jayy",
+    year: 2026,
+    cover: "/art/covers/different-onee-prod-129jayy.jpg",
+    audio: "/audio/flatbed-freestyle.wav",
+    soundcloudOnly: true,
     type: "Single",
     era: "Southside Chronicles",
     description:
